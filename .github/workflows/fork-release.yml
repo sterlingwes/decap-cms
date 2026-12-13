@@ -7,8 +7,8 @@ name: Fork release
 # It runs on every push to main that changes what goes into the bundle (merged
 # PRs, upstream syncs), or from the Actions tab; both tag the commit as
 # fork-v<decap-cms version>-<short sha>. Pushing a tag starting with `fork-v`
-# releases under that name instead. Upstream's publish/create-release workflows
-# only match `decap-*@*` tags, so these releases never trigger an npm publish.
+# releases under that name instead. Upstream's npm publish/create-release
+# workflows are removed from this fork, so no release here publishes to npm.
 
 on:
   workflow_dispatch:
